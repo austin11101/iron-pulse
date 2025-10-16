@@ -93,7 +93,7 @@ const Contact = () => {
                       type="tel"
                       value={formData.phone}
                       onChange={handleChange}
-                      placeholder="(555) 123-4567"
+                      placeholder="0658846757"
                       className="mt-2"
                     />
                   </div>
@@ -129,8 +129,8 @@ const Contact = () => {
                     <div>
                       <h3 className="font-heading font-bold text-xl mb-2">Visit Us</h3>
                       <p className="text-muted-foreground">
-                        123 Fitness Street<br />
-                        Los Angeles, CA 90001
+                        Pretoria, South Africa<br />
+                        Gauteng, 0002
                       </p>
                     </div>
                   </div>
@@ -146,7 +146,7 @@ const Contact = () => {
                     <div>
                       <h3 className="font-heading font-bold text-xl mb-2">Call Us</h3>
                       <p className="text-muted-foreground">
-                        (555) 123-4567<br />
+                        0658846757<br />
                         Available 7 days a week
                       </p>
                     </div>
@@ -163,8 +163,7 @@ const Contact = () => {
                     <div>
                       <h3 className="font-heading font-bold text-xl mb-2">Email Us</h3>
                       <p className="text-muted-foreground">
-                        info@ironpulsefitness.com<br />
-                        support@ironpulsefitness.com
+                        austinbal28@gmail.com
                       </p>
                     </div>
                   </div>
@@ -202,7 +201,7 @@ const Contact = () => {
             <Card className="bg-card border-border overflow-hidden">
               <div className="w-full h-96 bg-secondary flex items-center justify-center">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3305.0961515450346!2d-118.24532492346544!3d34.05223831688103!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2c648fa1d6f85%3A0x8d89d335e3ab2863!2sLos%20Angeles%2C%20CA!5e0!3m2!1sen!2sus!4v1710000000000!5m2!1sen!2sus"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14326.60128258781!2d28.1872578!3d-25.7478676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e9561e9e6b2e8b3%3A0x7e9e8e9e8e9e8e9e!2sPretoria%2C%20South%20Africa!5e0!3m2!1sen!2sza!4v1710000000000!5m2!1sen!2sza"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}

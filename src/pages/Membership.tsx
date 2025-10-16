@@ -7,7 +7,7 @@ const Membership = () => {
   const plans = [
     {
       name: "Basic",
-      price: "$29",
+      price: "R29",
       period: "per month",
       description: "Perfect for getting started on your fitness journey",
       features: [
@@ -22,7 +22,7 @@ const Membership = () => {
     },
     {
       name: "Standard",
-      price: "$59",
+      price: "R59",
       period: "per month",
       description: "Our most popular plan for serious fitness enthusiasts",
       features: [
@@ -39,7 +39,7 @@ const Membership = () => {
     },
     {
       name: "Premium",
-      price: "$99",
+      price: "R99",
       period: "per month",
       description: "Complete fitness experience with personal training",
       features: [
